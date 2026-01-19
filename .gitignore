@@ -1,9 +1,10 @@
+# Backup artifacts
 *.img
 *.img.xz
 *.dmg
 
-# Ignore temp script if it wasn't deleted
-pishrink.sh
-
-# macOS system files
+# System
 .DS_Store
+
+# Temp files (rarely used now)
+Dockerfile.temp
